@@ -1,5 +1,6 @@
 # sanic-cms
-The easy-to-use python cms/blog system. build on Sanic framework, a fast python framework.
+
+简单易用的内容管理系统。基于 Sanic 框架，一个运行很快的 Python Web 框架。
 
 # 定位
 
